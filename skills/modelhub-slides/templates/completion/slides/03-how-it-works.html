@@ -1,0 +1,20 @@
+<!-- How it works as a pipeline between two fixed ends, with the rules that make it trustworthy underneath. -->
+<section class="slide" data-title="How it works" data-section="Report">
+  <div class="top"><div class="eyebrow rv">{{icon:globe}}3 · How it works · the flow</div>{{pg}}</div>
+  <h2 class="rv">How it works: <em>check the question, ask the model, check the answer</em></h2>
+  <div class="body">
+    <div class="pipe rv">
+      <div class="end">User or app<small>every request</small></div>
+      <div class="steps">
+        <div class="sp o"><i>{{icon:shield-check}}</i><b>Instant rules</b><span>Passwords, personal data and tools. Known shapes, in under 0.01 s.</span><em>HIDE OR BLOCK</em></div>
+        <div class="sp k"><i>{{icon:eye-chart}}</i><b>AI checker</b><span>A small model judges the meaning of the question in about 0.1 s.</span><em>BLOCK</em></div>
+        <div class="sp p"><i>{{icon:cube}}</i><b>AI model</b><span>Receives only what passed, with labels in place of hidden values.</span><em>ANSWER</em></div>
+        <div class="sp g"><i>{{icon:lock}}</i><b>Answer checks</b><span>The same rules and the checker run again on the answer.</span><em>HIDE OR BLOCK</em></div>
+      </div>
+      <div class="end">User<small>sees the reason if stopped</small></div>
+    </div>
+    <div class="facts3 rv"><div class="f3"><i>1</i><div><b>The first stop ends the message</b><span>Nothing after it runs.</span></div></div><div class="f3"><i>2</i><div><b>Same input, same result</b><span>Two repeated runs gave identical outcomes.</span></div></div><div class="f3"><i>3</i><div><b>Safe when a check fails</b><span>If a guardrail breaks, the message is blocked.</span></div></div></div>
+    <div class="takeaway rv"><b>Instant rules first,</b> then the AI checker reads what is left.<i>|</i><b>Every stop is recorded</b> with its reason.</div>
+    <div class="footline"><span>Name the configuration files and the order they run in.</span><span>3 · How it works</span></div>
+  </div>
+</section>

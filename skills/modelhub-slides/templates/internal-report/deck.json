@@ -1,0 +1,8 @@
+{
+  "title": "Weekly review · AI platform update",
+  "description": "Detailed compact internal report template: a weekly or monthly review with dense, evidence-heavy slides.",
+  "layout": "stage", "theme": "internal",
+  "footer": "Weekly review · AI platform update · DD Month YYYY · Internal", "footer_right": "AI Platform team",
+  "out": "internal-report.html", "notes": true,
+  "slides": ["01-cover.html", "02-products.html", "03-progress.html", "04-how-it-works.html", "05-standard-way.html", "06-next.html", "07-thanks.html"]
+}

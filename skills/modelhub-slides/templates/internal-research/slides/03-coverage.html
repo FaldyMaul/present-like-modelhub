@@ -1,0 +1,17 @@
+<!-- Coverage: one row per requirement, one status chip per provider, and a summary of what the rows add up to. -->
+<section class="slide" data-title="Coverage">
+  <div class="top"><div class="eyebrow rv">{{icon:shield-check}}<b>02</b>What the client asks</div>{{pg}}</div>
+  <h2 class="rv">The blueprint has 8 points: <em>we cover the model side of 5 today</em></h2>
+  <p class="lead rv">Each partner column shows that partner's own view; check the evidence behind every mark before it goes in a bid.</p>
+  <div class="body">
+    <table class="cov rv"><tr><th>#</th><th>Blueprint point</th><th style="text-align:center">ModelHub</th><th>How</th><th style="text-align:center">Builder A</th><th style="text-align:center">Partner</th><th style="text-align:center">Gap</th></tr>
+      <tr><td class="no">1</td><td class="rq"><b>Give each agent a goal, owner, limits and budget</b></td><td class="c"><span class="sq live">Ready</span></td><td class="how">Budget per team and key; switch a key off at once</td><td class="c"><span class="sq test">Internal</span></td><td class="c"><span class="sq part">Partly</span></td><td class="c"><span class="sq part">Partly</span></td></tr>
+      <tr><td class="no">2</td><td class="rq"><b>Record actions, outputs, cost and approvals</b></td><td class="c"><span class="sq live">Ready</span></td><td class="how">Every model request logged with its cost</td><td class="c"><span class="sq test">Internal</span></td><td class="c"><span class="sq live">Ready</span></td><td class="c"><span class="sq live">No gap</span></td></tr>
+      <tr><td class="no">3</td><td class="rq"><b>Control access to systems, tools and data</b></td><td class="c"><span class="sq live">Ready</span></td><td class="how">Users, teams and keys; which models each key may use</td><td class="c"><span class="sq test">Internal</span></td><td class="c"><span class="sq part">Partly</span></td><td class="c"><span class="sq part">Partly</span></td></tr>
+      <tr><td class="no">4</td><td class="rq"><b>Manage context and memory during a task</b></td><td class="c"><span class="sq none">Not a model job</span></td><td class="how">Passes context to the model; holds no memory</td><td class="c"><span class="sq test">Internal</span></td><td class="c"><span class="sq part">Partly</span></td><td class="c"><span class="sq part">Partly</span></td></tr>
+      <tr><td class="no">5</td><td class="rq"><b>Coordinate several tasks or agents</b></td><td class="c"><span class="sq none">Not a model job</span></td><td class="how">Outside the model layer</td><td class="c"><span class="sq test">Internal</span></td><td class="c"><span class="sq part">Partly</span></td><td class="c"><span class="sq stall">Not available</span></td></tr>
+      <tr><td class="no">6</td><td class="rq"><b>Roll out changes under approval</b></td><td class="c"><span class="sq stall">Planned</span></td><td class="how">A log of admin changes is planned; no approval step</td><td class="c"><span class="sq none">None</span></td><td class="c"><span class="sq live">Ready</span></td><td class="c"><span class="sq live">No gap</span></td></tr></table>
+    <div class="sum3 rv"><div class="g"><b>Model side of points 1, 2 and 3</b>Our gateway and dashboard, in production today.</div><div class="n"><b>Partner: points 2 and 6 ready</b>The rest partly; verify each in a demo.</div><div class="r"><b>Partly covered: points 1, 3, 4 and 5</b>No one is fully ready; the blueprint must design these.</div></div>
+  </div>
+  {{foot}}
+</section>

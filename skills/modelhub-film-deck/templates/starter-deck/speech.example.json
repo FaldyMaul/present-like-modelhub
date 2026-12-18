@@ -1,0 +1,26 @@
+{
+  "cps": 13.5, "pause_end": 0.4, "pause_comma": 0.15, "limit_s": 120,
+  "cover": "Good morning. Let me show you how we build a deck.",
+  "slides": [
+    { "file": "01-hook.html", "title": "1 · The standard", "lead": 1.0, "tail": 1.2, "lines": [
+      [1, "", "A ModelHub deck plays like a film."],
+      [2, "", "It opens with a moment the audience already knows."],
+      [3, "", "A pitch has five slides."],
+      [4, "", "Each slide carries one idea."],
+      [5, "", "And each headline is twelve words or fewer."],
+      [6, "", "Everything arrives in the order you tell it."] ] },
+    { "file": "02-route.html", "title": "2 · Route first", "lead": 0.4, "tail": 1.2, "lines": [
+      [1, "", "Start with who is in the room. Leaders want one decision."],
+      [2, "", "Customers want their problem solved."],
+      [3, "", "Engineers want to know how it works."],
+      [4, "", "Then pick the deck type."],
+      [5, "", "An animated pitch."],
+      [6, "", "A progress report."],
+      [7, "", "An overview."],
+      [8, "", "Or a one-slide video."],
+      [9, "", "The type decides the structure and the pace."] ] }
+  ],
+  "min": { "1:2": 4.3 },
+  "pause": { "2:4": 3.0 },
+  "speed": {}
+}

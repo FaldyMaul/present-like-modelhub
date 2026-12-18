@@ -1,0 +1,17 @@
+{
+  "name": "modelhub-presentation-skills",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Node tools used by the ModelHub presentation skills: deck QA, video rendering.",
+  "type": "commonjs",
+  "scripts": {
+    "build:templates": "node -e \"const {execSync:x}=require('child_process');for(const t of ['external','compact-report','research','compact-deck','internal-report','internal-research','completion','guide'])x('python skills/modelhub-slides/engine/build_slides.py skills/modelhub-slides/templates/'+t,{stdio:'inherit'});x('python skills/modelhub-film-deck/kit/build_deck.py skills/modelhub-film-deck/templates/starter-deck',{stdio:'inherit'})\"",
+    "check:slides": "node -e \"const {execSync:x}=require('child_process'),fs=require('fs');for(const t of ['external','compact-report','research','compact-deck','internal-report','internal-research','completion','guide'].filter(t=>t!=='guide')){const d='skills/modelhub-slides/templates/'+t;const h=fs.readdirSync(d).find(f=>f.endsWith('.html'));x('node skills/modelhub-slides/scripts/check_slides.mjs '+d+'/'+h+' qa-out/'+t,{stdio:'inherit'})}\"",
+    "check:starter": "node skills/modelhub-film-deck/scripts/check_deck.mjs skills/modelhub-film-deck/templates/starter-deck/starter-deck.html qa-out/starter"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "puppeteer-core": "^23.0.0"
+  },
+  "license": "MIT"
+}

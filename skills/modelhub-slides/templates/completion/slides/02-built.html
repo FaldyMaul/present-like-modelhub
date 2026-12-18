@@ -1,0 +1,17 @@
+<!-- What was built, grouped by category: what each group stops, its items with their action, and how it was tested. -->
+<section class="slide" data-title="What we built" data-section="Report">
+  <div class="top"><div class="eyebrow rv">{{icon:cube}}2 · The guardrails · what we built</div>{{pg}}</div>
+  <h2 class="rv">What we built: <em>13 guardrails in 5 categories</em></h2>
+  <div class="body">
+    <div class="cats rv">
+      <div class="cat b"><div class="hd2"><i>{{icon:cube}}</i><div><b>Tools</b><span>1 guardrail</span></div></div><div class="in2"><div class="lb">Stops</div><p>AI agents using risky tools, like server commands or payments.</p><div class="it">Approved tool list<div><span class="act block">BLOCK</span>question and answer</div></div><div class="tw"><small>Tested with</small>Our AI-agent tests with dangerous tools</div></div></div>
+      <div class="cat o"><div class="hd2"><i>{{icon:key}}</i><div><b>Passwords</b><span>3 guardrails</span></div></div><div class="in2"><div class="lb">Stops</div><p>Passwords and access keys leaving through AI.</p><div class="it">Password and key blocker<div><span class="act block">BLOCK</span>question and answer</div></div><div class="it">Older-message cleaner<div><span class="act hide">HIDE</span>chat history, files</div></div><div class="tw"><small>Tested with</small>Our tests with fake passwords and keys</div></div></div>
+      <div class="cat b"><div class="hd2"><i>{{icon:users}}</i><div><b>Personal data</b><span>4 guardrails</span></div></div><div class="in2"><div class="lb">Stops</div><p>ID numbers, phone, email and card numbers reaching AI models.</p><div class="it">Email, phone and card guard<div><span class="act hide">HIDE</span><span class="act block">BLOCK</span>both ways</div></div><div class="it">National ID hider<div><span class="act hide">HIDE</span>question and answer</div></div><div class="tw"><small>Tested with</small>Our tests with fake personal data</div></div></div>
+      <div class="cat r"><div class="hd2"><i>{{icon:alert}}</i><div><b>Harmful content</b><span>4 guardrails · AI checker</span></div></div><div class="in2"><div class="lb">Stops</div><p>Jailbreaks, tricks, harmful requests and answers.</p><div class="it">AI checker on the question<div><span class="act block">BLOCK</span>question</div></div><div class="it">Hidden-instruction finder<div><span class="act watch">WATCH</span>files the AI reads</div></div><div class="tw"><small>Tested with</small>Public benchmarks, named in the appendix</div></div></div>
+      <div class="cat g"><div class="hd2"><i>{{icon:globe}}</i><div><b>Leak links</b><span>1 guardrail</span></div></div><div class="in2"><div class="lb">Stops</div><p>Links in answers that secretly send data out.</p><div class="it">Data-leak link remover<div><span class="act hide">HIDE</span>answer, also live</div></div><div class="tw"><small>Tested with</small>Our AI-agent tests with hidden links</div></div></div>
+    </div>
+    <div class="legend rv"><span><span class="act block">BLOCK</span> the message stops</span><span><span class="act hide">HIDE</span> the value becomes a label</span><span><span class="act watch">WATCH</span> recorded only, for now</span></div>
+    <div class="takeaway rv"><b>Instant rules:</b> tools, passwords, personal data and leak links.<i>|</i><b>AI checker:</b> harmful content, which rules cannot read.</div>
+    <div class="footline"><span>System names are in the appendix. Test results for every category: slide 4.</span><span>2 · What we built</span></div>
+  </div>
+</section>

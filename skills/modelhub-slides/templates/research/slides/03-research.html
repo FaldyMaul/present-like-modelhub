@@ -1,0 +1,24 @@
+<!-- A research slide: the finding as the headline, a dot plot and its table, three boxed conclusions, one footnote. -->
+<section class="slide" data-title="Research finding">
+  <div class="shead"><span>02 · Worker model research</span><span class="bn">Model<b>Hub</b> / Research</span></div>
+  <div class="content">
+    <h2 class="rv">Worker selection follows capability and observed usage</h2>
+    <p class="lead rv">The most-used model today stays the default. Public adoption data is shown separately from benchmark scores.</p>
+    <div class="c2 rv" style="grid-template-columns:1fr 1.05fr;gap:24px">
+      <div class="chartbox"><div class="h3" style="font-size:20px">Benchmark index · higher is better</div>
+        <svg viewBox="0 0 760 290"><g stroke="#dce3ec"><path d="M250 20V250M360 20V250M470 20V250M580 20V250M690 20V250"/></g>
+          <g text-anchor="end"><text x="232" y="48">Frontier A, max</text><text x="232" y="92">Worker A</text><text x="232" y="136">Frontier A, medium</text><text x="232" y="180">Worker B, max</text><text x="232" y="224">Worker C</text></g>
+          <circle cx="662" cy="42" r="8" fill="#112b49"/><circle cx="558" cy="86" r="8" fill="#e3202f"/><circle cx="551" cy="130" r="8" fill="#112b49"/><circle cx="536" cy="174" r="8" fill="#e3202f"/><circle cx="529" cy="218" r="8" fill="#8fa0b3"/>
+          <g font-weight="800"><text x="720" y="48" fill="#112b49">56</text><text x="720" y="92" style="fill:#e3202f">42</text><text x="720" y="136">41</text><text x="720" y="180" style="fill:#e3202f">39</text><text x="720" y="224">38</text></g>
+          <g text-anchor="middle"><text x="250" y="278">0</text><text x="360" y="278">15</text><text x="470" y="278">30</text><text x="580" y="278">45</text><text x="690" y="278">60</text></g></svg></div>
+      <div class="tbox"><table><tr><th>Reference</th><th>Parameters</th><th>Cost / task</th><th>Weekly use</th></tr>
+        <tr><td>Frontier A, max</td><td>Closed</td><td>5.46</td><td>n/a</td></tr><tr><td>Worker A</td><td>320B</td><td>0.28</td><td>#3</td></tr><tr><td>Frontier A, medium</td><td>Closed</td><td>0.48</td><td>n/a</td></tr>
+        <tr><td>Worker B, max</td><td>552B</td><td>0.27</td><td>#1</td></tr><tr><td>Worker C</td><td>309B</td><td>0.06</td><td>#4</td></tr></table></div>
+    </div>
+    <div class="concl rv"><div class="cbox"><h3>Worker B · select</h3><p>Addresses the <b>most-used model</b> today. First by token volume in public usage.</p></div>
+      <div class="cbox"><h3>Worker A · select</h3><p>Adds a <b>second worker family</b> for reasoning, tools and structured workflows.</p></div>
+      <div class="cbox"><h3>Worker C · reserve</h3><p>Keep the existing global route and <b>test as a future local cost challenger</b>.</p></div></div>
+    <div class="fnote rv" style="margin-top:20px">Sample data. State the date range of the usage data, what was not supplied, and any counts that exclude stored components.</div>
+  </div>
+  <div class="foot"><span>Sources: <a>[3]</a><a>[4]</a><a>[5]</a></span><span>{{date}} · <span class="pg"></span></span></div>
+</section>

@@ -1,0 +1,12 @@
+{
+  "title": "ModelHub deck starter",
+  "description": "Starter deck for the ModelHub presentation skill: four animated slides that show the standard components.",
+  "lang": "en",
+  "out": "starter-deck.html",
+  "cover": { "logo": "logos/mh_logo.png", "title": "Your headline question.", "accent": "The part that matters, in red." },
+  "slides": ["01-hook.html", "02-route.html", "03-data.html", "04-ask.html"],
+  "segments": [[0, 1, 99], [1, 1, 3], [1, 4, 99], [2, 1, 99], [3, 1, 4], [3, 5, 99]],
+  "sound": false,
+  "notes": false,
+  "use3d": true
+}

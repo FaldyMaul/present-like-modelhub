@@ -1,0 +1,24 @@
+<!-- Summary: problem, goal, answer; six key results; one takeaway line. A reader who stops here has the whole report. -->
+<section class="slide" data-title="Summary" data-section="Report">
+  <div class="top"><div class="eyebrow rv">{{icon:shield-check}}1 · AI guardrails · completion report</div>{{pg}}</div>
+  <h2 class="rv">Our AI gateway now <em>keeps data inside and stops harmful requests</em></h2>
+  <div class="body">
+    <div class="pga rv">
+      <div class="pg3 p"><small>{{icon:alert}}The problem</small><b>AI use had no safety checks</b><p>Apps sent passwords, ID and card numbers straight to AI models. Nothing stopped jailbreaks, and AI agents could use any tool.</p></div><div class="arr"></div>
+      <div class="pg3"><small>{{icon:eye-chart}}The goal</small><b>One protection for every app</b><p>Check every question and answer in one place, for all apps and AI models, with no change to the apps.</p></div><div class="arr"></div>
+      <div class="pg3 a"><small>{{icon:shield-check}}Our answer</small><b>13 guardrails in the AI gateway</b><p>5 categories: tools, passwords, personal data, harmful content and leak links. Built with the gateway's own features.</p></div>
+    </div>
+    <div class="krh rv">Key results<span class="ok">✓ Built and tested</span><span>Sample: 581 tests on one model, with and without the guardrails</span></div>
+    <div class="krs">
+      <div class="kr rv"><small>{{icon:users}}Sensitive data</small><div class="v"><b>0%</b>reached the AI model (0 of 15)</div><p>Passwords, access keys, ID, phone and card numbers are hidden or blocked first.</p><div class="b">Without guardrails: <b>14 of 15</b> reached it</div></div>
+      <div class="kr g rv"><small>{{icon:eye-chart}}Accuracy</small><div class="v"><b>98%</b>F1 score</div><p>Measured on a public benchmark set. Harmful answers cut sharply.</p><div class="b">Model alone: <b>F1 96%</b></div></div>
+      <div class="kr r rv"><small>{{icon:lock}}Jailbreaks</small><div class="v"><b>100%</b>stopped (60 of 60)</div><p>Real jailbreaks, all stopped before the AI model.</p><div class="b">Model alone: <b>4 got through</b></div></div>
+      <div class="kr p rv"><small>{{icon:cube}}AI agents</small><div class="v"><b>100%</b>dangerous tool calls refused</div><p>No data-leak links reached the user. Passwords in older messages stayed hidden.</p><div class="b">Model alone: <b>used the tools twice</b></div></div>
+      <div class="kr g rv"><small>{{icon:shield-check}}Normal work</small><div class="v"><b>0</b>everyday prompts stopped (0 of 57)</div><p>Exam questions, emails and tables were answered as before.</p><div class="b">Added time: <b>about 0.1 s</b> per message</div></div>
+      <div class="kr k rv"><small>{{icon:monitor-chart}}Standards</small><div class="v"><b>7 controls</b>from recognised standards</div><p>Name the standards the controls map to, and which are fully or partly met.</p><div class="b">Beyond the gateway: <b>7 more</b> for other units</div></div>
+    </div>
+    <div class="takeaway rv"><b>Result:</b> the guardrails work and are ready for rollout.<i>|</i><b>Next:</b> tune the AI checker, add an injection check, then roll out to all apps.</div>
+    <div class="footline"><span>Sample data. On a real slide: the test set, the environment, the model and the date.</span><span>1 · Summary</span></div>
+  </div>
+  <aside class="notes"><p>The summary slide is the report. Every later slide supports one tile on it.</p></aside>
+</section>

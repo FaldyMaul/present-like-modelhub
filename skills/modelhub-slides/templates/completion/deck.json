@@ -1,0 +1,8 @@
+{
+  "title": "AI guardrails · completion report",
+  "subtitle": "AI platform · DD Month YYYY",
+  "description": "Technical report for internal readers: a completion report with summary, what was built, how it works, results, decisions and proof in the appendix.",
+  "layout": "sidebar", "theme": "completion",
+  "out": "completion-report.html", "notes": true,
+  "slides": ["01-summary.html", "02-built.html", "03-how-it-works.html", "04-results.html", "05-next.html", "06-thanks.html", "07-proof.html"]
+}

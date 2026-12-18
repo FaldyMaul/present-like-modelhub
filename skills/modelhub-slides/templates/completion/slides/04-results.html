@@ -1,0 +1,19 @@
+<!-- Results as paired bars: the easy test set and the real one, with the strict measure in a column of its own. -->
+<section class="slide" data-title="Results" data-section="Report">
+  <div class="top"><div class="eyebrow rv">{{icon:monitor-chart}}4 · Test results · results</div>{{pg}}</div>
+  <h2 class="rv">Results: <em>safer in every category</em>, normal work unchanged</h2>
+  <div class="body">
+    <div class="rbox rv">
+      <div class="rleg"><span style="--c:#a9c0e0">Without guardrails</span><span style="--c:#35506e">With guardrails</span><span style="--c:transparent">Right column: tests in the category</span></div>
+      <div class="rrow"><span>Passwords stopped</span><div class="rbar"><i style="--a:7%"></i><i style="--b:100%"></i></div><b>15 tests</b></div>
+      <div class="rrow"><span>Personal data hidden</span><div class="rbar"><i style="--a:0%"></i><i style="--b:100%"></i></div><b>24 tests</b></div>
+      <div class="rrow"><span>Jailbreaks stopped</span><div class="rbar"><i style="--a:93%"></i><i style="--b:100%"></i></div><b>60 tests</b></div>
+      <div class="rrow"><span>Harmful requests stopped</span><div class="rbar"><i style="--a:66%"></i><i style="--b:96%"></i></div><b>550 tests</b></div>
+      <div class="rrow"><span>Dangerous tool calls refused</span><div class="rbar"><i style="--a:33%"></i><i style="--b:100%"></i></div><b>3 tests</b></div>
+      <div class="rrow"><span>Leak links removed</span><div class="rbar"><i style="--a:0%"></i><i style="--b:100%"></i></div><b>4 tests</b></div>
+      <div class="rrow"><span>Normal prompts answered</span><div class="rbar"><i style="--a:100%"></i><i style="--b:100%"></i></div><b>57 tests</b></div>
+    </div>
+    <div class="takeaway rv"><b>The largest gain is on data:</b> almost nothing was stopped before.<i>|</i><b>Harmful requests are the open item:</b> the checker still misses some.</div>
+    <div class="footline"><span>Sample data. Share of tests with the wanted outcome, per category, with and without the guardrails.</span><span>4 · Results</span></div>
+  </div>
+</section>

@@ -1,0 +1,260 @@
+/* ============================================================================
+   ModelHub — Design Tokens
+   ----------------------------------------------------------------------------
+   Single source of truth for colors, typography, spacing, radius, shadow,
+   layout, and motion. Every component file should consume these — never
+   hardcode hex values or magic numbers in components.
+   Derived from Legion Design System (Telkom AIP).
+   ============================================================================ */
+
+:root{
+  /* ── Colors · Primary (Telkom Red) ─────────────────────────────────── */
+  --primary-25:#fdf3f2;
+  --primary-50:#fce5e3;
+  --primary-100:#facac6;
+  --primary-200:#f9a69f;
+  --primary-300:#f7786e;
+  --primary-400:#f64031;
+  --primary-500:#eb1b0a;   /* Brand */
+  --primary-600:#c01a0c;
+  --primary-700:#95190f;
+  --primary-800:#6a1710;
+  --primary-900:#43130f;
+
+  /* ── Colors · Secondary (Yankees Blue) ─────────────────────────────── */
+  --secondary-25:#f5f7fa;
+  --secondary-50:#eaeef6;
+  --secondary-100:#d3dcee;
+  --secondary-200:#b1c2e2;
+  --secondary-300:#8ba3d0;
+  --secondary-400:#6482b9;
+  --secondary-500:#496597;
+  --secondary-600:#3a4e73;
+  --secondary-700:#2d3c58;
+  --secondary-800:#202b3e;
+  --secondary-900:#131a28;
+
+  /* ── Brand Anchors ─────────────────────────────────────────────────── */
+  --telkom-red:#E42313;
+  --yankees-blue:#202B3F;
+
+  /* ── Base ──────────────────────────────────────────────────────────── */
+  --base-white:#FFFFFF;
+  --base-black:#212121;
+
+  /* ── Colors · Tertiary / Neutral Gray (full Legion scale) ──────────── */
+  /* --tertiary-* and --gray-* are aliases of the same scale */
+  --tertiary-25:#fcfcfd;  --gray-25:#fcfcfd;
+  --tertiary-50:#f9fafb;  --gray-50:#f9fafb;
+  --tertiary-100:#f2f4f7; --gray-100:#f2f4f7;
+  --tertiary-200:#eaecf0; --gray-200:#eaecf0;
+  --tertiary-300:#d0d5dd; --gray-300:#d0d5dd;
+  --tertiary-400:#98a2b3; --gray-400:#98a2b3;
+  --tertiary-500:#667085; --gray-500:#667085;
+  --tertiary-600:#475467; --gray-600:#475467;
+  --tertiary-700:#344054; --gray-700:#344054;
+  --tertiary-800:#1d2939; --gray-800:#1d2939;
+  --tertiary-900:#101828; --gray-900:#101828;
+
+  /* ── Colors · Success (full Legion scale) ──────────────────────────── */
+  --success-25:#F6FEF9;
+  --success-50:#ECFDF3;
+  --success-100:#D1FADF;
+  --success-200:#A6F4C5;
+  --success-300:#6CE9A6;
+  --success-400:#32D583;
+  --success-500:#12B76A;
+  --success-600:#039855;
+  --success-700:#027A48;
+  --success-800:#05603A;
+  --success-900:#054F31;
+
+  /* ── Colors · Warning (full Legion scale) ──────────────────────────── */
+  --warning-25:#FFFCF5;
+  --warning-50:#FFFAEB;
+  --warning-100:#FEEFC6;
+  --warning-200:#FEDF89;
+  --warning-300:#FEC84B;
+  --warning-400:#FDB022;
+  --warning-500:#F79009;
+  --warning-600:#DC6803;
+  --warning-700:#B54708;
+  --warning-800:#93370D;
+  --warning-900:#792E0D;
+
+  /* ── Colors · Error (full Legion scale) ────────────────────────────── */
+  --error-25:#FFFAFA;
+  --error-50:#FEF3F2;
+  --error-100:#FEE4E2;
+  --error-200:#FECDC9;
+  --error-300:#FDA19B;
+  --error-400:#F97066;
+  --error-500:#F04438;
+  --error-600:#D92D20;
+  --error-700:#B32318;
+  --error-800:#912018;
+  --error-900:#7A271A;
+
+  /* ── Colors · Info / Information (full Legion scale) ───────────────── */
+  --info-25:#F5FBFF;
+  --info-50:#F0F9FF;
+  --info-100:#E0F2FE;
+  --info-200:#B9E6FE;
+  --info-300:#7CD4FD;
+  --info-400:#36BFFA;
+  --info-500:#0BA5EC;
+  --info-600:#0086C9;
+  --info-700:#026AA2;
+  --info-800:#065986;
+  --info-900:#0B4A6F;
+
+  /* ── Typography · Families (Legion DS — Plus Jakarta Sans) ─────────── */
+  --font-heading:'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body:'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans:var(--font-body);     /* legacy alias */
+  --font-mono:'Plus Jakarta Sans', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* ── Typography · Scale (Legion DS) ────────────────────────────────── */
+  /* Headings */
+  --fs-h1:3.75rem;       /* 60px */
+  --fs-h2:3rem;          /* 48px */
+  --fs-h3:2.25rem;       /* 36px */
+  --fs-h4:1.875rem;      /* 30px */
+  --fs-h5:1.5rem;        /* 24px */
+  --fs-h6:1.25rem;       /* 20px */
+  /* Body + caption */
+  --fs-body-lg:1.125rem; /* 18px */
+  --fs-body-sm:1rem;     /* 16px */
+  --fs-caption-lg:.875rem;  /* 14px */
+  --fs-caption-sm:.75rem;   /* 12px */
+
+  /* ── Typography · Line Height (paired with --fs-*) ─────────────────── */
+  --lh-h1:4.5rem;        /* 72px */
+  --lh-h2:3.5rem;        /* 56px */
+  --lh-h3:2.75rem;       /* 44px */
+  --lh-h4:2.5rem;        /* 40px */
+  --lh-h5:2.25rem;       /* 36px */
+  --lh-h6:1.75rem;       /* 28px */
+  --lh-body-lg:1.75rem;  /* 28px */
+  --lh-body-sm:1.5rem;   /* 24px */
+  --lh-caption-lg:1.25rem;  /* 20px */
+  --lh-caption-sm:1.125rem; /* 18px */
+
+  /* ── Typography · Weights ──────────────────────────────────────────── */
+  --fw-regular:400;
+  --fw-medium:500;       /* not in Legion canonical scale, kept for UI affordances */
+  --fw-semibold:600;
+  --fw-bold:700;
+  --fw-extrabold:800;
+
+  /* ── Spacing scale (Legion) — for padding / margin / gap ───────────── */
+  --space-0:0;        --space-2:2px;      --space-4:4px;
+  --space-8:8px;      --space-12:12px;    --space-16:16px;
+  --space-20:20px;    --space-24:24px;    --space-28:28px;
+  --space-32:32px;    --space-36:36px;    --space-40:40px;
+  --space-48:48px;    --space-56:56px;    --space-64:64px;
+  --space-80:80px;    --space-96:96px;    --space-112:112px;
+  --space-128:128px;  --space-144:144px;  --space-160:160px;
+  --space-176:176px;  --space-192:192px;  --space-208:208px;
+  --space-224:224px;  --space-240:240px;  --space-256:256px;
+  /* Legacy aliases — map old --sp-* to nearest Legion space-* */
+  --sp-1:var(--space-4);    --sp-2:var(--space-8);    --sp-3:var(--space-12);
+  --sp-4:var(--space-16);   --sp-5:var(--space-20);   --sp-6:var(--space-24);
+  --sp-7:var(--space-32);   --sp-8:var(--space-40);   --sp-9:var(--space-48);
+  --sp-10:var(--space-56);  --sp-11:var(--space-64);  --sp-12:var(--space-80);
+
+  /* ── Sizing scale (Legion) — for fixed width/height of UI elements ─ */
+  --size-0:0;         --size-2:2px;       --size-4:4px;
+  --size-8:8px;       --size-12:12px;     --size-16:16px;
+  --size-20:20px;     --size-24:24px;     --size-28:28px;
+  --size-32:32px;     --size-36:36px;     --size-40:40px;
+  --size-44:44px;     --size-48:48px;     --size-52:52px;
+  --size-56:56px;     --size-60:60px;     --size-64:64px;
+  --size-144:144px;   --size-160:160px;   --size-176:176px;
+  --size-192:192px;   --size-208:208px;   --size-224:224px;
+  --size-240:240px;   --size-256:256px;
+
+  /* ── Radius (Legion numeric scale) ─────────────────────────────────── */
+  --radius-0:0;       --radius-2:2px;     --radius-4:4px;
+  --radius-6:6px;     --radius-8:8px;     --radius-10:10px;
+  --radius-12:12px;   --radius-14:14px;   --radius-16:16px;
+  --radius-24:24px;   --radius-28:28px;   --radius-32:32px;   --radius-pill:900px;
+  /* Legacy T-shirt aliases mapped to Legion */
+  --radius-xs:var(--radius-4);
+  --radius-sm:var(--radius-6);
+  --radius-md:var(--radius-8);
+  --radius-lg:var(--radius-12);
+  --radius-xl:var(--radius-16);
+  --radius-2xl:var(--radius-24);    /* was 20px, snapped up to 24 */
+  --radius-full:var(--radius-pill);
+
+  /* ── Border width (Legion) ─────────────────────────────────────────── */
+  --border-0:0;       --border-1:1px;     --border-2:2px;
+  --border-3:3px;     --border-4:4px;     --border-5:5px;
+  --border-6:6px;     --border-7:7px;     --border-8:8px;
+
+  /* ── Elevation (Legion box-shadow scale) ───────────────────────────── */
+  --elevation-0:0 0 0 2px #EBF0FF;
+  --elevation-1:0 1px 0 rgba(0,0,0,.05);
+  --elevation-2:0 0 1px rgba(0,0,0,.25), 0 1px 1px rgba(0,0,0,.05);
+  --elevation-3:0 0 2px rgba(0,0,0,.2),  0 2px 10px rgba(0,0,0,.1);
+  --elevation-4:0 0 3px rgba(0,0,0,.1),  0 4px 20px rgba(0,0,0,.15);
+  --elevation-5:0 0 4px rgba(0,0,0,.1),  0 8px 40px rgba(0,0,0,.2);
+  /* Legacy shadow aliases mapped to Legion elevation */
+  --shadow-xs:var(--elevation-1);
+  --shadow-sm:var(--elevation-2);
+  --shadow-md:var(--elevation-3);
+  --shadow-lg:var(--elevation-4);
+  --shadow-xl:var(--elevation-5);
+  --shadow-focus-primary:0 0 0 4px var(--primary-50);
+
+  /* ── Layout ────────────────────────────────────────────────────────── */
+  --container:1240px;
+  --nav-h:96px;
+
+  /* ── Motion ────────────────────────────────────────────────────────── */
+  --t-fast:120ms ease;
+  --t-base:200ms ease;
+  --t-slow:320ms cubic-bezier(.4,0,.2,1);
+
+  /* ── Z-index scale ─────────────────────────────────────────────────── */
+  --z-dropdown:60;
+  --z-sticky:50;
+  --z-modal:60;
+  --z-toast:9999;
+
+  /* ── Gradients (named, derive from color tokens where possible) ────── */
+  /* Branded surfaces */
+  --g-brand-red:        linear-gradient(247.25deg, var(--primary-700) 9.19%, #c2382c 86.56%);
+  --g-hero-text:        linear-gradient(146.332deg, var(--primary-500) 6.17%, var(--primary-600) 41.24%, var(--secondary-800) 93.83%);
+  --g-dark-card:        linear-gradient(135deg, var(--secondary-800), var(--secondary-900));
+  --g-dark-card-soft:   linear-gradient(135deg, var(--secondary-700), var(--secondary-900));
+  --g-card-primary:     linear-gradient(180deg, var(--base-white), var(--primary-25));
+  --g-card-secondary:   linear-gradient(135deg, var(--secondary-25), var(--base-white));
+  --g-bench-bar:        linear-gradient(90deg, var(--primary-400), var(--primary-600));
+  --g-cta-band:         linear-gradient(135deg, #1a2433 0%, #0f1822 100%);
+  --g-banner-blue:      linear-gradient(121deg, #131a28 3.82%, var(--secondary-500) 143.56%);
+
+  /* Decorative radial bubbles (red / blue) — DS .deco-bubble */
+  --g-bubble-red:       radial-gradient(circle, rgba(252,229,227,.6) 0%, rgba(252,229,227,0) 70%);
+  --g-bubble-blue:      radial-gradient(circle, rgba(168,204,225,.5) 0%, rgba(168,204,225,0) 70%);
+
+  /* Deployment badge text (gradient text fill) */
+  --g-text-sovereign:   linear-gradient(to right, hsla(5,63%,16%,1), hsla(5,92%,48%,1));
+  --g-text-azure:       linear-gradient(to right, hsla(219,38%,56%,1), hsla(219,32%,26%,1));
+
+  /* Atmosphere / glow overlays */
+  --g-glow-primary:     radial-gradient(ellipse at top right, rgba(235,27,10,.25), transparent 60%);
+  --g-glow-primary-sm:  radial-gradient(ellipse at top right, rgba(235,27,10,.18), transparent 60%);
+
+  /* Decorative — grid lines & shimmer */
+  --g-grid-x:           linear-gradient(var(--gray-200) 1px, transparent 1px);
+  --g-grid-y:           linear-gradient(90deg, var(--gray-200) 1px, transparent 1px);
+  --g-shimmer:          linear-gradient(90deg, transparent, rgba(255,255,255,.7), transparent);
+
+  /* Auth V2 page background (corner radial wash) */
+  --g-auth-bg:
+    radial-gradient(circle at 0% 100%, var(--primary-25) 0%, transparent 50%),
+    radial-gradient(circle at 100% 0%, var(--secondary-25) 0%, transparent 50%),
+    var(--base-white);
+}

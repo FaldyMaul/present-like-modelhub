@@ -1,0 +1,7 @@
+{
+  "title": "ModelHub · Enterprise value proposition",
+  "description": "Compact deck template: one or two dense dark slides that each carry a whole argument.",
+  "layout": "stage", "theme": "compact-dark",
+  "out": "compact-deck.html", "notes": true,
+  "slides": ["01-value-proposition.html", "02-before-after.html"]
+}

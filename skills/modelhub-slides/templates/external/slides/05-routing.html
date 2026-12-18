@@ -1,0 +1,22 @@
+<!-- How a request is routed: three checks, then one of two routes. Name the regulations that apply to your customer. -->
+<section class="slide" data-title="Routing">
+  <div class="eyebrow rv">How routing works</div>
+  <h2 class="rv">Sovereign by default. <em>Global by choice.</em></h2>
+  <p class="lead rv">Each request is checked against identity and policy, then sent to the route your organization approved for that kind of data.</p>
+  <div class="body">
+    <div class="routing rv">
+      <div class="reqbox"><i>{{icon:monitor-chart}}</i><b>AI request</b><span>from a user, app or agent</span></div><div class="arrow"></div>
+      <div class="checks"><div class="top"><img src="{{asset:logos/mh_mark_dark.png}}" alt="">ModelHub checks every request</div>
+        <div class="chk"><div class="n">1</div><div><b>Who is calling?</b><span>User, team, application and API key</span></div><i>{{icon:users}}</i></div>
+        <div class="chk"><div class="n">2</div><div><b>What is allowed?</b><span>Model scope, budget, rate limits and guardrails</span></div><i>{{icon:shield-check}}</i></div>
+        <div class="chk"><div class="n">3</div><div><b>Where should it run?</b><span>Route chosen by data class and policy</span></div><i>{{icon:globe}}</i></div></div>
+      <div class="link"></div>
+      <div style="display:grid;gap:18px">
+        <div class="rcard sov"><div class="mini"><span>Sovereign route · default</span><span>Managed GPU pool</span></div><h3>Indonesia-hosted</h3><p>For sensitive, regulated and high-volume workloads</p><div class="tags"><span class="tag">Confidential data</span><span class="tag">Customer information</span><span class="tag">Internal documents</span><span class="tag">Regulated workloads</span></div></div>
+        <div class="rcard glob"><div class="mini"><span>Global route · by permission</span><span>Per caller and data class</span></div><h3>Vetted global providers</h3><p>When you need frontier capability not yet hosted locally</p><div class="tags"><span class="tag">Advanced coding</span><span class="tag">Best-in-class reasoning</span><span class="tag">Experimentation</span><span class="tag">Non-sensitive workloads</span></div></div>
+      </div>
+    </div>
+    <div class="c2"><div class="strip rv">{{icon:lock}}<span>Requests stay within the selected route class, <b>including retries and fallbacks</b>.</span></div><div class="strip rv">{{icon:shield-check}}<span>Helps you evidence data-residency obligations. <b>Name the regulations that apply.</b></span></div></div>
+  </div>
+  {{foot}}
+</section>

@@ -1,0 +1,25 @@
+<!-- Light slide with a headline swap. deck.json splits it into two click-through slides at step 4. -->
+<section class="slide" data-key="route" data-dur="16.5"
+  data-cues='[[0.3,1],[1.6,2],[3.0,3],[6.4,4],[7.4,5],[8.8,6],[10.2,7],[11.6,8],[13.4,9]]'>
+  <img class="brand" src="{{asset:logos/mh_logo.png}}" alt="ModelHub">{{pg}}
+  <div class="hd">
+    <div class="kick"><i>1</i>Route first</div>
+    <div class="swap">
+      <h2 data-out="4">Start with <em>who is in the room.</em></h2>
+      <h2 data-in="4">Then pick <em>the deck type that fits.</em></h2>
+    </div>
+  </div>
+  <div class="body grid3 vc" data-out="4">
+    <div class="card" data-in="1"><div class="ic">{{icon:users}}</div><h3>Leaders and directors</h3><p>Plain words, one decision per slide, numbers with their source.</p></div>
+    <div class="card" data-in="2"><div class="ic">{{icon:key}}</div><h3>Customers and partners</h3><p>Their problem first, then how ModelHub solves it, then one next step.</p></div>
+    <div class="card" data-in="3"><div class="ic">{{icon:server}}</div><h3>Engineers</h3><p>How it works, what it costs, what can go wrong, and where to look.</p></div>
+  </div>
+  <div class="body grid4 vc" style="row-gap:36px">
+    <div class="card" data-in="5"><div class="n">A</div><h3>Report or briefing</h3><p>Plain HTML slides. Status, numbers, decisions.</p></div>
+    <div class="card" data-in="6"><div class="n">B</div><h3>Customer deck</h3><p>Their problem, the product, one next step.</p></div>
+    <div class="card" data-in="7"><div class="n">C</div><h3>Cinematic pitch</h3><p>Self-playing slides like these, for a short talk.</p></div>
+    <div class="card" data-in="8"><div class="n">D</div><h3>Video slide</h3><p>A looping slide around a product film.</p></div>
+    <p class="lead" data-in="9" style="grid-column:1/-1">The type decides the structure, the pace and the delivery format.</p>
+  </div>
+  <div class="foot"><span>Source: modelhub-presentation, routing guide.</span><span>ModelHub</span></div>
+</section>

@@ -1,0 +1,7 @@
+{
+  "title": "Model catalogue and sovereign roadmap",
+  "description": "Technical research report template: evidence-first slides with tables, a dot plot, boxed conclusions and numbered sources.",
+  "layout": "stage", "theme": "research", "date": "DD MON YYYY",
+  "out": "research-report.html", "notes": false,
+  "slides": ["01-cover.html", "02-catalogue.html", "03-research.html", "04-recap.html", "05-sources.html"]
+}

@@ -1,0 +1,21 @@
+<section>
+  <h2><i>2</i>Connect in three steps</h2>
+  <ol class="steps">
+    <li><b>Set the address.</b> Point the tool's base URL at the gateway instead of the provider.</li>
+    <li><b>Set the key.</b> Export it in your shell, then restart the tool.</li>
+    <li><b>Pick a model.</b> Use a model name from the catalogue. Sovereign models keep the request in the country.</li>
+  </ol>
+  <h3>Example</h3>
+<pre><code>export OPENAI_BASE_URL="https://your-gateway.example/v1"
+export OPENAI_API_KEY="$MODELHUB_KEY"      # read from your secret store
+
+curl "$OPENAI_BASE_URL/chat/completions" \
+  -H "Authorization: Bearer $OPENAI_API_KEY" -H "Content-Type: application/json" \
+  -d '{"model": "your-model-name", "messages": [{"role": "user", "content": "Hello"}]}'</code></pre>
+  <div class="box tip"><b>Tip:</b> start with a sovereign model. Switch to a global one only when the task needs it and your team is allowed.</div>
+  <h3>What each setting does</h3>
+  <table><tr><th>Setting</th><th>Value</th><th>Why</th></tr>
+    <tr><td><code>base URL</code></td><td>The gateway address</td><td>Every request passes the same checks and is recorded.</td></tr>
+    <tr><td><code>key</code></td><td>Your team key</td><td>Ties usage and budget to your team.</td></tr>
+    <tr><td><code>model</code></td><td>A catalogue name</td><td>Decides whether the request stays sovereign.</td></tr></table>
+</section>

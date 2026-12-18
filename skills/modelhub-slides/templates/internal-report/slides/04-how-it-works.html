@@ -1,0 +1,24 @@
+<!-- How it works as a chain, then the results as four large figures, each with what it was compared to. -->
+<section class="slide" data-title="Guardrails">
+  <div class="top"><div class="eyebrow rv">{{icon:shield-check}}<b>03</b>AI guardrails</div>{{pg}}</div>
+  <h2 class="rv">Guardrails: <em>every AI question and answer is checked twice</em></h2>
+  <p class="lead rv">13 guardrails inside ModelHub protect every app at once, with no change to the apps.</p>
+  <div class="body">
+    <div class="row rv"><span class="sq live">Developed</span><span class="sq live">Implemented in staging</span><span class="srcline">Built with the gateway's own features · tested with and without guardrails</span></div>
+    <div class="chain rv">
+      <div class="node">{{icon:users}}User or app</div><div class="arr"></div>
+      <div class="chk2"><small>Check 1 · the question</small><ul><li>Blocks passwords and access keys</li><li>Hides personal data: ID number, phone, card</li><li>Stops jailbreaks and risky tools</li></ul></div><div class="arr"></div>
+      <div class="node dk">{{icon:cube}}AI model</div><div class="arr"></div>
+      <div class="chk2"><small>Check 2 · the answer</small><ul><li>Hides personal data again</li><li>Blocks harmful answers</li><li>Removes data-leak links</li></ul></div><div class="arr"></div>
+      <div class="node">{{icon:users}}User</div>
+    </div>
+    <div class="bigs">
+      <div class="big rv"><b>0 of 15</b><span>passwords and personal data reached the AI model</span><small>Without guardrails: 14 of 15</small></div>
+      <div class="big rv"><b>60 of 60</b><span>jailbreaks stopped</span><small>Without guardrails: 4 got through</small></div>
+      <div class="big rv"><b>0 of 57</b><span>everyday prompts wrongly stopped</span><small>Exam questions, emails and tables work as before</small></div>
+      <div class="big n rv"><b>0.1 s</b><span>added per message</span><small>Measured on a public benchmark set</small></div>
+    </div>
+    <p class="srcline rv">Sample data. On a real slide: name the test report, its date, the number of tests and the model used.</p>
+  </div>
+  {{foot}}
+</section>

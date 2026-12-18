@@ -1,0 +1,8 @@
+{
+  "title": "Governed AI agents",
+  "description": "Internal research report template: a positioning or opportunity analysis that ends in a recommendation.",
+  "layout": "stage", "theme": "internal",
+  "footer": "Governed AI agents · DD Month YYYY · Internal", "footer_right": "AI Platform team",
+  "out": "internal-research.html", "notes": true,
+  "slides": ["01-cover.html", "02-summary.html", "03-coverage.html", "04-building-blocks.html", "05-roles.html", "06-sources.html"]
+}

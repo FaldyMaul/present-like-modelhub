@@ -1,0 +1,14 @@
+{
+  "name": "modelhub-skills",
+  "description": "Skills from the ModelHub team: build and deliver presentations in the ModelHub house style.",
+  "owner": {
+    "name": "ModelHub team"
+  },
+  "plugins": [
+    {
+      "name": "modelhub-presentations",
+      "source": "./",
+      "description": "ModelHub presentation skills: route, write, design, animate, build and deliver decks in the house style."
+    }
+  ]
+}

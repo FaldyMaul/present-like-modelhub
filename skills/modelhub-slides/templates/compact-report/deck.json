@@ -1,0 +1,7 @@
+{
+  "title": "ModelHub update · sovereign AI",
+  "description": "Compact report template: one dense white page for a leadership pack, with the finding as the headline, three evidence columns, a timeline and sources.",
+  "layout": "stage", "theme": "compact-report",
+  "out": "compact-report.html", "notes": false,
+  "slides": ["01-update.html"]
+}

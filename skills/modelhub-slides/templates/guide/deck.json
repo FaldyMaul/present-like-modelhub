@@ -1,0 +1,7 @@
+{
+  "title": "How to connect a tool to ModelHub",
+  "subtitle": "Guide · updated Month Year",
+  "description": "Guide template: a scrolling how-to with a contents list, numbered steps, code, callouts and a checklist.",
+  "layout": "guide", "out": "guide.html",
+  "slides": ["01-intro.html", "02-steps.html", "03-troubleshooting.html"]
+}

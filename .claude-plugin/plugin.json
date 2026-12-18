@@ -1,0 +1,17 @@
+{
+  "name": "modelhub-presentations",
+  "description": "Build ModelHub and AI Playground presentations in the house style: route the request to one of eleven design sets, then make HTML reading decks (external decks, internal and technical reports, compact one-pagers, guides) or video-style animated decks, and deliver them as PDF, video or PowerPoint.",
+  "version": "1.2.0",
+  "author": {
+    "name": "ModelHub team"
+  },
+  "keywords": [
+    "presentation",
+    "slides",
+    "pitch",
+    "modelhub",
+    "html",
+    "animation"
+  ],
+  "license": "MIT"
+}

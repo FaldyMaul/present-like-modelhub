@@ -1,0 +1,8 @@
+{
+  "title": "ModelHub for Enterprise",
+  "description": "External deck template for customers and partners: dark cover, evidence, the governed layer, pillars, routing, the dashboard, a start path and a closing.",
+  "layout": "stage", "theme": "external",
+  "footer": "Enterprise AI, under your control", "footer_right": "modelhub.aiplayground.id",
+  "out": "external-deck.html", "notes": true,
+  "slides": ["01-cover.html", "02-why-now.html", "03-control-layer.html", "04-pillars.html", "05-routing.html", "06-command-center.html", "07-start.html", "08-closing.html"]
+}

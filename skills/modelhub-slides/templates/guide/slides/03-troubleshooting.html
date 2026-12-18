@@ -1,0 +1,12 @@
+<section>
+  <h2><i>3</i>If it does not work</h2>
+  <table><tr><th>You see</th><th>It means</th><th>Do this</th></tr>
+    <tr><td><code>401</code></td><td>The key is missing or wrong</td><td>Check the variable is set in the shell that runs the tool.</td></tr>
+    <tr><td><code>403</code></td><td>Your team may not use that model</td><td>Pick another model or ask your admin.</td></tr>
+    <tr><td><code>429</code></td><td>The team budget or rate limit is reached</td><td>Wait, or ask for a higher budget.</td></tr>
+    <tr><td>Blocked by a guardrail</td><td>The request held data that must not leave</td><td>Read the reason in the response and remove that data.</td></tr></table>
+  <div class="box stop"><b>Do not work around a guardrail.</b> If a block looks wrong, report it with the request ID.</div>
+  <h2><i>4</i>Checklist</h2>
+  <ul class="checks"><li>The tool answers through the gateway address.</li><li>The key is read from the environment, not from a file.</li><li>Your request shows up in the usage record.</li></ul>
+  <div class="box done"><b>Done.</b> Your tool now uses the same door as everyone else.</div>
+</section>

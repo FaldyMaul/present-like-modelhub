@@ -1,0 +1,9 @@
+node_modules/
+qa-out/
+qa/
+**/frames*/
+**/tmp/
+*.mp4
+*.pptx
+__pycache__/
+.DS_Store

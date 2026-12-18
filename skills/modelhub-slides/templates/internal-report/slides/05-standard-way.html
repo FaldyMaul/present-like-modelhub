@@ -1,0 +1,17 @@
+<!-- A procedure as a table: what always holds, then each step, when it is finished, what it is based on, its status. -->
+<section class="slide" data-title="How we run it">
+  <div class="top"><div class="eyebrow rv">{{icon:lock}}<b>04</b>How we run it</div>{{pg}}</div>
+  <h2 class="rv">The standard way: <em>six steps</em> for every AI security test, each finished before the next</h2>
+  <div class="body" style="gap:0">
+    <div class="always rv">{{icon:lock}}ALWAYS<span>Written approval</span><span>Never on live systems</span><span>Only approved targets</span><span>Every action recorded</span><span>A person checks every result</span></div>
+    <table class="stp rv"><tr><th>Step</th><th>What happens</th><th>Finished when</th><th>Based on</th><th>Status</th></tr>
+      <tr><td><i>1</i><b>Get approval</b></td><td>The product owner approves in writing: what to test, when, and who to call.</td><td><b>Signed approval</b></td><td><small>Name the standard</small></td><td><span class="st next">Required</span></td></tr>
+      <tr><td><i>2</i><b>Prepare a test copy</b></td><td>Use a test copy with test accounts and a backup. Never the live system.</td><td><b>Confirmed it is not live</b></td><td><small>Name the standard</small></td><td><span class="st next">Required</span></td></tr>
+      <tr><td><i>3</i><b>Set up the AI</b></td><td>The tool runs on our own servers and is pointed only at the approved targets.</td><td><b>Targets match the approval</b></td><td><small>Name the standard</small></td><td><span class="st live">In use</span></td></tr>
+      <tr><td><i>4</i><b>Run the test</b></td><td>The AI attacks the app. Stop at once if it touches anything outside the approved targets.</td><td><b>Test done, every action recorded</b></td><td><small>Name the standard</small></td><td><span class="st live">In use</span></td></tr>
+      <tr><td><i>5</i><b>Check the results</b></td><td>A person re-checks every issue, removes false alarms and rates how serious it is.</td><td><b>Only checked issues are reported</b></td><td><small>Name the standard</small></td><td><span class="st live">In use</span></td></tr>
+      <tr><td><i>6</i><b>Report</b></td><td>A report with each issue rated by severity goes to the product owner to fix.</td><td><b>Product owner has the report</b></td><td><small>Name the standard</small></td><td><span class="st live">In use</span></td></tr></table>
+    <div class="takeaway rv" style="margin-top:14px;padding:10px 20px;font-size:18px">AI is fast but can be wrong, so <b>a person approves every test and checks every result</b> before it is reported.</div>
+  </div>
+  {{foot}}
+</section>

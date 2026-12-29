@@ -13,6 +13,7 @@ Not covered by the MIT licence:
 | three.js r187, inside `mh-kit.js` | `skills/modelhub-film-deck/assets/3d/` | MIT |
 | Model icons (Qwen, Gemma, DeepSeek, GPT, Claude) | `skills/modelhub-presentation/assets/icons/models/` | Lobe Icons, MIT; the marks belong to their owners |
 | Sound effects | `skills/modelhub-film-deck/assets/sfx/` | Generated with ElevenLabs sound effects for the ModelHub product film; use is subject to the generating account's ElevenLabs terms |
+| Writing patterns | `skills/modelhub-copywriting/references/humanize.md` | List of machine-writing marks adapted from the humanizer skill (MIT, Siqi Chen), rewritten for decks and extended for Indonesian |
 | Design approach | `references/design-standard.md` | Priority-ordered approach adapted from the UI UX Pro Max skill (MIT, Next Level Builder); no text or data copied |
 
 ## Sample data

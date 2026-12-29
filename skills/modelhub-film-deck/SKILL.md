@@ -10,7 +10,8 @@ timeline of numbered steps and then waits for a click. This is the high-effort t
 talk of a few minutes, a film-like deck to share, or a looping screen; use `modelhub-slides` for everything else.
 
 The shared standard lives in the sibling skill and applies here: read
-`modelhub-presentation/references/copywriting.md` and `design-standard.md` before writing slides, and
+`modelhub-presentation/references/copywriting.md` and `design-standard.md` before writing slides, write the
+text and any speech script with `modelhub-copywriting` (a pitch is Plain register), and
 `lessons-learned.md` before the first build of a session.
 
 ## Three things this skill makes

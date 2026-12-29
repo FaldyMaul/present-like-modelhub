@@ -14,7 +14,8 @@ out so the eye finds the conclusion first.
 
 If the design set is not decided yet, route first with `modelhub-presentation` (its `references/routing.md`).
 The shared standard lives there and applies here: read `modelhub-presentation/references/copywriting.md` and
-`design-standard.md` before writing slides, and `lessons-learned.md` before the first build of a session.
+`design-standard.md` before writing slides, write the text with `modelhub-copywriting` (register by reader,
+English or Indonesian) and run its `scripts/check_copy.py` on the built file, and `lessons-learned.md` before the first build of a session.
 
 ## The eight design sets
 

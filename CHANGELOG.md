@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.3.0
+- New skill `modelhub-copywriting`: routes the wording by reader into three registers (Plain for directors,
+  management and customers; Working for internal reports; Technical for internal technical reports), in English
+  or Bahasa Indonesia.
+- Rules for Indonesian text that keeps common English terms in English, with term lists, grammar, tone and number format.
+- A list of the marks of machine writing in both languages, with fixes, and worked before and after examples.
+- `check_copy.py`: scans HTML, deck.json, Markdown or text for dashes used as connectors, chat leftovers, stock
+  phrases, long sentences, unexplained jargon and stiff translations. `npm run check:copy` runs it on the templates.
+- The router now asks for language and register, and no longer assumes English.
+
 ## 1.2.0
 - Slide design sets rebuilt from the delivered decks of each family, at their real density and sizes:
   external deck, compact report, technical research report, compact deck, internal report, internal research

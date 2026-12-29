@@ -2,6 +2,10 @@
 
 The audience hears the slide once, at the speaker's pace, and cannot scroll back. Every rule here follows from that.
 
+This file covers deck copy: headlines, numbers, approved lines. How the sentences themselves are written is in
+the `modelhub-copywriting` skill: the register for each reader (Plain, Working, Technical), Indonesian text
+with English terms, and removing the marks of machine writing. Use both.
+
 ## Contents
 1. Order of work
 2. Headlines
@@ -98,6 +102,7 @@ When a speaker presents a video-style deck, the script is written to the steps (
 - One sentence per step. The step appears as the sentence begins.
 - Short sentences that can be said in one breath. Conversational, for people who are not technical.
 - Indonesian speech over English slides is normal. Keep product terms in English ("AI Gateway", "Guardrails").
+  `modelhub-copywriting/references/bahasa-indonesia.md` has the full rules for Indonesian text.
 - Read numbers the way people say them: "satu dari empat", not "dua puluh lima persen" when the slide shows "1 in 4".
 - The opening line is said on the cover, before the first click.
 - Leave silence before a big transition (a zoom, a headline swap, the closing) so the speaker finishes first.

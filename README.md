@@ -1,8 +1,8 @@
 # ModelHub presentation skills
 
 Agent skills for building ModelHub and AI Playground presentations: a router that works out what kind of
-presentation is needed, two builders (plain HTML slides, and video-style animated decks), and a delivery skill
-for video and PowerPoint. Every output is one self-contained HTML file on a fixed 16:9 stage that opens offline.
+presentation is needed, two builders (plain HTML slides, and video-style animated decks), a copywriting skill
+that writes for the reader in English or Bahasa Indonesia, and a delivery skill for video and PowerPoint. Every output is one self-contained HTML file on a fixed 16:9 stage that opens offline.
 
 ![The eleven design sets](skills/modelhub-presentation/examples/gallery/design-sets.jpg)
 
@@ -13,6 +13,7 @@ for video and PowerPoint. Every output is one self-contained HTML file on a fixe
 | [`modelhub-presentation`](skills/modelhub-presentation/SKILL.md) | **Start here.** Route the request (audience, kind of deck, design set), and read the shared standard: copywriting, design, assets, lessons learned |
 | [`modelhub-slides`](skills/modelhub-slides/SKILL.md) | Build HTML reading decks: external decks, compact reports, technical research reports, compact decks, internal reports, internal research reports, technical completion reports, guides |
 | [`modelhub-film-deck`](skills/modelhub-film-deck/SKILL.md) | Build video-style decks: self-playing animated slides with timed steps and optional live 3D, click-through film decks, looping video slides |
+| [`modelhub-copywriting`](skills/modelhub-copywriting/SKILL.md) | Write the words so the reader gets it on the first read: plain language for directors and customers, team language for internal reports, exact language for technical reports; Indonesian that keeps common English terms in English; no marks of machine writing. Includes a copy checker |
 | [`modelhub-deck-delivery`](skills/modelhub-deck-delivery/SKILL.md) | Time a video-style deck to a speech, render one MP4 per slide, build a PowerPoint, render a looping video around a film |
 
 ## The eleven design sets
@@ -41,7 +42,7 @@ Each slide set has its own theme and a working template rebuilt from a family of
 /plugin install modelhub-presentations@modelhub-skills
 ```
 
-**Plain skills:** copy all four folders under `skills/` into `~/.claude/skills/` (or a project's
+**Plain skills:** copy all five folders under `skills/` into `~/.claude/skills/` (or a project's
 `.claude/skills/`). Keep them together: the builders load fonts, logos and icons from `modelhub-presentation/assets`.
 
 **Other agents:** the skills follow the open Agent Skills format (a folder with `SKILL.md`, `references/`,
@@ -60,6 +61,7 @@ npm install
 npm run build:templates     # builds the eight slide templates and the animated starter deck
 npm run check:slides        # QA on every slide template; screenshots in qa-out/
 npm run check:starter       # QA on the animated starter deck
+npm run check:copy          # wording check on every built slide template
 ```
 
 Open any built file under `skills/modelhub-slides/templates/*/` or
@@ -68,6 +70,8 @@ Open any built file under `skills/modelhub-slides/templates/*/` or
 > Make this week's internal review for my director: platform status, usage, and the decisions we need.
 
 > Build a five-slide pitch about guardrails for our leaders. I have four minutes and will speak in Indonesian.
+
+> Tulis ulang slide ini untuk direksi. Bahasanya yang gampang dipahami, jangan terlalu teknis.
 
 ## Layout
 
@@ -90,6 +94,9 @@ skills/
     references/              animation, deck-engine, qa-checklist
     scripts/                 check_deck.mjs
     examples/benchmarks/     a full pitch as 5 slides and as 11 clicks, a video slide
+  modelhub-copywriting/      the words: register by reader, English and Bahasa Indonesia
+    references/              reader-routes, bahasa-indonesia, humanize, examples
+    scripts/                 check_copy.py
   modelhub-deck-delivery/    video, PowerPoint, speech timing
     references/              speech-timing, video-rendering
     scripts/                 speech_timing.py, record_slide.mjs, seamcheck.py, make_pptx.py, render_video_slide.mjs
